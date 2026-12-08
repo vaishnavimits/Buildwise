@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE materials [
+  <!ELEMENT materials (material+)>
+  <!ELEMENT material (name, unit, rate)>
+  <!ATTLIST material id ID #REQUIRED category CDATA #REQUIRED>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT unit (#PCDATA)>
+  <!ELEMENT rate (#PCDATA)>
+]>
+<materials>
+  <material id="cement" category="Binding"><name>Cement (OPC 53)</name><unit>bag (50 kg)</unit><rate>400</rate></material>
+  <material id="steel" category="Reinforcement"><name>TMT Steel Fe500</name><unit>kg</unit><rate>65</rate></material>
+  <material id="bricks" category="Masonry"><name>Red Clay Bricks</name><unit>piece</unit><rate>9</rate></material>
+  <material id="sand" category="Aggregate"><name>River Sand</name><unit>cft</unit><rate>55</rate></material>
+  <material id="aggregate" category="Aggregate"><name>Stone Aggregate 20 mm</name><unit>cft</unit><rate>45</rate></material>
+</materials>
