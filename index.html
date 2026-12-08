@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | BuildWise</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><script src="js/main.js" defer></script></head>
+<body><header class="top"><a class="logo" href="index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10H3z" fill="#f2a900"/><path d="M8 21v-7h8v7" fill="#14181f"/></svg>Build<b>Wise</b></a>
+<button id="menuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="index.html" class=active aria-current=page>Home</a></li><li><a href="estimator.html">Estimator</a></li><li><a href="planner.html">Planner</a></li><li><a href="materials.html">Rates</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></nav><button id="themeBtn" aria-label="Toggle dark mode">Dark</button></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="pill">Home construction cost estimator</p>
+<h1>Build smart.<br>Spend wise.</h1>
+<p class="sub">Enter your plot area, set today's material rates and see what your dream home will really cost, before you hire a single worker.</p>
+<div class="btns"><a class="btn" href="estimator.html">Detailed estimate</a><a class="btn ghost" href="projects.html">See projects</a></div></div>
+<aside class="quick" aria-label="Quick estimate"><h2>Quick estimate</h2>
+<label for="qArea">Area per floor <output id="qAreaOut"></output></label><input type="range" id="qArea" min="500" max="5000" step="50" value="1200">
+<fieldset class="seg"><legend>Floors</legend><label><input type="radio" name="qf" value="1" checked><span>1</span></label><label><input type="radio" name="qf" value="2"><span>2</span></label><label><input type="radio" name="qf" value="3"><span>3</span></label><label><input type="radio" name="qf" value="4"><span>4</span></label></fieldset>
+<fieldset class="seg"><legend>Quality</legend><label><input type="radio" name="qg" value="basic"><span>Basic</span></label><label><input type="radio" name="qg" value="standard" checked><span>Standard</span></label><label><input type="radio" name="qg" value="premium"><span>Premium</span></label></fieldset>
+<div class="qres"><svg id="houseSvg" viewBox="0 -20 120 140" aria-label="House illustration"></svg><div><p class="muted2">Estimated cost</p><p class="big" id="qTotal"></p><p class="muted2" id="qPer"></p><p class="muted2" id="qTime"></p></div></div>
+<a class="btn full" href="estimator.html">Get full breakup</a></aside></section>
+<section class="stats"><div><b data-count="12500">0</b><span>estimates made</span></div><div><b data-count="5">0</b><span>materials tracked</span></div><div><b data-count="350">0</b><span>homes planned</span></div><div><b data-count="98">0</b><span>% accuracy feedback</span></div></section>
+<section class="wrap split"><div><h2>Where your money goes</h2><p class="lead">A typical home budget splits like this. Tap a part to see its share.</p>
+<ul class="legend" id="legend"></ul></div><div class="donut" id="donut"><div class="hole"><b id="dPct">35%</b><span id="dName">Structure</span></div></div></section>
+<section class="band"><div class="wrap split rev"><div class="ph"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=70" alt="Workers building a concrete structure" loading="lazy"></div><div><h2>From plot to handover</h2>
+<ol class="timeline"><li><h3>Plan and design</h3><p>Fix the area, floors and budget.</p></li><li><h3>Foundation</h3><p>Excavation, footing and plinth.</p></li><li><h3>Structure</h3><p>Columns, beams, slabs and walls.</p></li><li><h3>Finishing</h3><p>Plaster, flooring, paint, fittings.</p></li><li><h3>Handover</h3><p>Final checks and move in.</p></li></ol></div></div></section>
+<section class="wrap"><h2>What can my budget build?</h2><p class="lead">Slide your budget and see the area you can afford in each grade.</p>
+<label for="budget" class="blbl">Budget <output id="bLbl"></output></label><input type="range" id="budget" min="10" max="200" step="1" value="40"><ul class="bud" id="bOut"></ul></section>
+<section class="wrap"><h2>Pick a quality grade</h2><div class="cards">
+<article class="card"><h3>Basic</h3><p class="big sm">₹1,500 / sq ft</p><ul class="tick"><li>Standard cement and TMT steel</li><li>Plain tiles and distemper</li><li>Basic electrical fittings</li></ul></article>
+<article class="card hot"><h3>Standard</h3><p class="big sm">₹1,900 / sq ft</p><ul class="tick"><li>Branded cement and steel</li><li>Vitrified tiles and emulsion paint</li><li>Modular switches, branded taps</li></ul></article>
+<article class="card"><h3>Premium</h3><p class="big sm">₹2,600 / sq ft</p><ul class="tick"><li>Premium materials throughout</li><li>Marble or wooden flooring</li><li>Smart home wiring, false ceiling</li></ul></article></div></section>
+<section class="wrap"><h2>Recent homes</h2><div class="gal"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=70" alt="Modern white villa" loading="lazy"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=70" alt="House with pool" loading="lazy"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=70" alt="Contemporary home exterior" loading="lazy"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="Glass commercial building" loading="lazy"></div></section>
+<section class="cta"><h2>Ready to know your number?</h2><a class="btn" href="estimator.html">Start estimating</a></section></main>
+<footer class="foot"><div><a class="logo" href="index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10H3z" fill="#f2a900"/><path d="M8 21v-7h8v7" fill="#14181f"/></svg>Build<b>Wise</b></a><p>Plan your home budget before the first brick is laid.</p></div><ul><li><a href="index.html">Home</a></li><li><a href="estimator.html">Estimator</a></li><li><a href="planner.html">Planner</a></li><li><a href="materials.html">Rates</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul><p class="small">Web Technology Project, 2026. Estimates are indicative only and not a quotation.</p></footer></body></html>
